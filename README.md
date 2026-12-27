@@ -3,7 +3,9 @@
 Homebrew casks for my apps.
 
 ```sh
-brew install --cask floscom/tap/hop
+brew install floscom/tap/hop
 ```
+
+Use the full name for Hop. Plain `brew install hop` installs a different app, [HOP](https://golbin.github.io/hop/), an editor for HWP documents. By default macOS treats `HOP.app` and `Hop.app` as the same name, so the two can't both be in Applications.
 
 - **[Hop](https://github.com/floscom/hop)**: an Arc-style sidebar for Safari on macOS.
