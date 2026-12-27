@@ -1,6 +1,6 @@
 cask "hop" do
-  version "1.0.0"
-  sha256 "71199bdd14d36b43317f7c4b3e46152b59fe2849e8ee9352a74cc108d455e9ee"
+  version "1.1.0"
+  sha256 "6e8377a78e1677cd7cf0935f4108af5523a5f0de65737b34fd80eb075d249cba"
 
   url "https://github.com/floscom/hop/releases/download/v#{version}/Hop-#{version}.zip"
   name "Hop"
